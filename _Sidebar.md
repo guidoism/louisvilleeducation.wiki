@@ -1,1 +1,1 @@
-**Status**: Defining mission, looking for a space
+**Current Status**: Defining our mission and looking for a space
