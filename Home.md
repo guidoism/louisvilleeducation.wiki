@@ -1,6 +1,7 @@
 # Louisville Education Wiki
 
 - [[Inspiration]] - Other organizations we can learn from
+- [[Potential Locations]]
 - [[Bookshelf]]
 
 ## To Do
