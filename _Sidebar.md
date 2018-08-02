@@ -1,3 +1,5 @@
+[[Home]]
+
 **Current Status**: Defining our mission and looking for a space
 
 We are also working on postmortems for the shuttered Sudbury
