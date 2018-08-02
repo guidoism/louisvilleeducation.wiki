@@ -5,7 +5,7 @@
 
 ## To Do
 
-- Find a location
+- Find a location (both temporary and permanent)
 - Agree on mission and goals
 - Figure out finances
 - Figure out non-profit status stuff
