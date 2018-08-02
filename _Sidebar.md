@@ -1,4 +1,4 @@
-[[Home]]
+[[**Home**]]
 
 **Current Status**: Defining our mission and looking for a space
 
